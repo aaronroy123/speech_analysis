@@ -1,0 +1,4 @@
+Model,Accuracy
+Speech-Only,1.0
+Text-Only,0.1428571428571428
+Fusion,0.95625

@@ -1,0 +1,19 @@
+# Datasets
+data/
+*.zip
+
+# PyTorch Models
+models/saved_models/*.pth
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+.env
+
+# IDEs
+.vscode/
+.idea/
